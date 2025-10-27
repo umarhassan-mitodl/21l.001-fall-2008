@@ -4,8 +4,6 @@ description: Assignment supplement on techniques of close reading.
 file: /courses/21l-001-foundations-of-western-culture-homer-to-dante-fall-2008/b9fea184063a713b140bdf9cc657feba_tech_close_read1.pdf
 file_size: 67676
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

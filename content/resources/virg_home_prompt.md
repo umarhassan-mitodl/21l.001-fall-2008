@@ -7,8 +7,6 @@ description: 'Assignment to write a substantial (eight-page) essay that makes an
 file: /courses/21l-001-foundations-of-western-culture-homer-to-dante-fall-2008/546be38c4e1d1a9ed5371a8139c00ad7_virg_home_prompt.pdf
 file_size: 70340
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

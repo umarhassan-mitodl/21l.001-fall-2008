@@ -5,8 +5,6 @@ description: "Assignment to use techniques of close reading as a way of delving 
 file: /courses/21l-001-foundations-of-western-culture-homer-to-dante-fall-2008/46cc4d6a751e3d91c14ceab43ab43d35_close_read_exer1.pdf
 file_size: 68574
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

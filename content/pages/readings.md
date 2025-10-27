@@ -9,31 +9,29 @@ title: Readings
 uid: 2a519de1-cd36-daef-681e-937d7bcc9bf2
 ---
 
-The following texts are used in the course and may be downloaded from the following Web sites: [Project Gutenberg](http://www.gutenberg.org/), [Bartleby](http://www.bartleby.com/), and [The Internet Classics Archive](http://classics.mit.edu/).
+The following texts are used in the course and may be downloaded from the following Web sites: {{% resource_link "3754656b-0277-4998-b661-c2912a6490a3" "Project Gutenberg" %}}, {{% resource_link "da13af46-792e-41c7-9786-03674f90f99a" "Bartleby" %}}, and {{% resource_link "e9b41fac-9dbd-40e7-bcd3-848a904b5a14" "The Internet Classics Archive" %}}.
 
 Please note that these links are for informational purposes only. Students in class need to strictly follow the course and reading guidelines.
 
-Homer. _The Iliad_. ([Download from The Internet Classics Archive](http://classics.mit.edu/Homer/iliad.html))
+Homer. _The Iliad_. ({{% resource_link "fd3afc0c-b895-4167-8cfc-7c775043d034" "Download from The Internet Classics Archive" %}})
 
-Homer. _The Odyssey_. ([Download from Project Gutenberg](http://www.gutenberg.org/browse/BIBREC/BR1728.HTM
-))
+Homer. _The Odyssey_. ({{% resource_link "226dcd45-8f70-49e1-9406-e61e666043fb" "Download from Project Gutenberg" %}})
 
-Virgil. _The Aeneid_. ([Download from The Internet Classics Archive](http://classics.mit.edu/Virgil/aeneid.html))
+Virgil. _The Aeneid_. ({{% resource_link "280f126e-c663-4dfc-b14c-151ddb1108c6" "Download from The Internet Classics Archive" %}})
 
-Dante. _Inferno_. ([Download from Project Gutenberg](http://www.gutenberg.org/browse/BIBREC/BR1995.HTM
-))
+Dante. _Inferno_. ({{% resource_link "78a276a0-006a-4514-9f63-90b17a98bacc" "Download from Project Gutenberg" %}})
 
-Aeschylus. _Agamemnon_. ([Download from Bartleby](http://www.bartleby.com/8/1/))
+Aeschylus. _Agamemnon_. ({{% resource_link "8988b7d5-4f49-4621-bf00-3a60351814ea" "Download from Bartleby" %}})
 
-Aeschylus. _Libation Bearers_. ([Download from Bartleby](http://www.bartleby.com/8/2/))
+Aeschylus. _Libation Bearers_. ({{% resource_link "5e4a212f-2800-47b2-a716-64b0ebc57f69" "Download from Bartleby" %}})
 
-Aeschylus. _Eumenides_. ([Download from The Internet Classics Archive](http://classics.mit.edu/Aeschylus/eumendides.html))
+Aeschylus. _Eumenides_. ({{% resource_link "495571db-67d1-485c-9661-e488956ce63b" "Download from The Internet Classics Archive" %}})
 
-Jules. _Njáls saga_. ([Download from Project Gutenberg](http://www.gutenberg.org/etext/24888))
+Jules. _Njáls saga_. ({{% resource_link "e064d14e-e0b5-45b5-a0d0-c559f01ca92e" "Download from Project Gutenberg" %}})
 
-Anonymous. _Beowulf_. ([Download from Project Gutenberg](http://www.gutenberg.org/etext/19633))
+Anonymous. _Beowulf_. ({{% resource_link "b6761872-14e0-4535-9565-0a87c60c26c9" "Download from Project Gutenberg" %}})
 
-Marie de France. _Lais_. ([Download from Project Gutenberg](http://www.gutenberg.org/etext/11417))
+Marie de France. _Lais_. ({{% resource_link "ef2495ce-4880-4e55-ab19-858b4c33f8e9" "Download from Project Gutenberg" %}})
 
 Readings by Class Session
 -------------------------

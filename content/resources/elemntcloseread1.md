@@ -4,8 +4,6 @@ description: Assignment supplement on the elements of close reading.
 file: /courses/21l-001-foundations-of-western-culture-homer-to-dante-fall-2008/1edceb240bc75f850dd2a993e4ad2d60_elemntcloseread1.pdf
 file_size: 68304
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
